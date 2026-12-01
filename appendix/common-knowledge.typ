@@ -29,7 +29,7 @@
 	mark-color:red,
 )
 以下基本积分是读者应知应会的。其中标红色者为重中之重，必背。
-+ $integral x^a dif x=1/(a+1)x^(a+1)+C space (a!=1)$
++ $integral x^a dif x=1/(a+1)x^(a+1)+C space (a!=-1)$
 + $integral 1/x dif x=log abs(x)+C$
 + $integral ee^x dif x=ee^x+C$
 + $integral a^x dif x=1/(log a) a^x+C$
